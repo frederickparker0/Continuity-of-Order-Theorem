@@ -2,7 +2,7 @@
 
 status: future_plasma_source_protocol_intake_blocker_frozen_no_score
 blocker_id: TF100_FUTURE_PLASMA_RECONNECTION_SOURCE_PROTOCOL_INTAKE_BLOCKER_V0_1
-timestamp_local: 2026-06-28T00:15:47-04:00
+timestamp_local: 2026-06-28T00:39:58-04:00
 source_family: future plasma reconnection observed-source intake
 
 ## Purpose

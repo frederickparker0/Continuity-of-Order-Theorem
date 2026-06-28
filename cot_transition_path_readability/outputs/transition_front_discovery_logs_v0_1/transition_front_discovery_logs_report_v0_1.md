@@ -7,7 +7,7 @@ This audit checks discovery-rule, gap-matrix, pattern-ledger, and observed-data 
 ## Summary
 
 - gap rows: `9`
-- pattern/failure rows: `120`
+- pattern/failure rows: `121`
 - promotion ladder rows: `8`
 - blockers: `0`
 

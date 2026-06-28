@@ -185,6 +185,7 @@ def main():
         "queued",
         "plasma_source_protocol_intake_blocker_pending",
         "plasma_source_protocol_intake_blocker_frozen_pending_observed_source_packet_or_user_action",
+        "mms_public_source_route_protocol_packet_frozen_pending_local_manifest_and_source_admission",
     }
     require(
         lane_by_id["LANE_04"]["current_status"] in accepted_plasma_statuses,
@@ -194,6 +195,7 @@ def main():
         "not_yet_indexed_in_current_scaffold",
         "cot_transition_path_readability/docs/COT_TRANSITION_FRONT_CROSS_BRANCH_EXECUTABLE_LANE_SELECTOR_v0_1.md",
         "cot_transition_path_readability/docs/COT_TRANSITION_FRONT_FUTURE_PLASMA_RECONNECTION_SOURCE_PROTOCOL_INTAKE_BLOCKER_v0_1.md",
+        "cot_transition_path_readability/docs/COT_TRANSITION_FRONT_MMS_PUBLIC_RECONNECTION_SOURCE_ROUTE_PROTOCOL_PACKET_v0_1.md",
     }
     require(
         branches["future_plasma_reconnection"]["primary_artifact"]

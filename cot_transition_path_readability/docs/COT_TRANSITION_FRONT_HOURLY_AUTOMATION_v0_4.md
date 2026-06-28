@@ -39,7 +39,7 @@ The automation may move deeply through one branch when that branch has executabl
 
 ## Current Handoff
 
-As of the TF100 state, the active lane is:
+As of the TF101 state, the active lane is:
 
 ```text
 LANE_04 future_plasma_reconnection future_observed_front_candidate
@@ -48,7 +48,7 @@ LANE_04 future_plasma_reconnection future_observed_front_candidate
 The current next gate is:
 
 ```text
-TF101: STOP_FOR_USER_DATA_ACCESS_future_plasma_observed_source_protocol_packet. Hold until an observed magnetic reconnection plasma source/protocol packet is provided or indexed; then freeze source admission before any adapter admission, scoring, promotion, theorem claim, or evidence import.
+TF102: freeze a no-score MMS public reconnection local CDF manifest and source-admission decision or download/access blocker before any adapter admission, scoring, promotion, theorem claim, or evidence import.
 ```
 
 Local tables remain authoritative if they have advanced since this document was written.

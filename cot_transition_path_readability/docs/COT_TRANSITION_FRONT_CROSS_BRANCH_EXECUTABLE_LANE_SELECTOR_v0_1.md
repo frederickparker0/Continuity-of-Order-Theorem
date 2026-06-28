@@ -2,7 +2,7 @@
 
 status: cross_branch_executable_lane_selector_frozen_no_score
 selector_id: TF99_CROSS_BRANCH_EXECUTABLE_LANE_SELECTOR_V0_1
-timestamp_local: 2026-06-28T00:15:46-04:00
+timestamp_local: 2026-06-28T00:39:57-04:00
 source_family: TF98 ProteinGym lane-satisfaction rollover decision
 
 ## Purpose
