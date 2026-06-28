@@ -1,0 +1,9 @@
+level,claim_type,pass_condition,current_status,forbidden_upgrade
+TFR0,definitions_and_claim_grammar,"phi Gamma residual target controls and forbidden claims are defined","active_current_scaffold","no observed-data evidence claim"
+TFR1,schema_adapter_readiness,"front_row_schema can represent at least two branch adapters without changing their claim boundaries","passed_no_score","no scoring or promotion language"
+TFR2,no_score_adapter_preflight,"fracture and turbulence adapter rows pass completeness leakage and control-declaration checks","passed_no_score","no COT score claim"
+TFR3,single_domain_observed_front_readability,"one domain passes a locked observed residual-front target against all domain controls","not_started","no cross-domain claim"
+TFR4,within_domain_replication,"same domain passes independent source/specimen/family replication under frozen rules","not_started","no theorem claim"
+TFR5,cross_domain_schema_reuse,"two domains use the same schema and residual-front grammar while preserving evidence isolation","not_started","no evidence transfer between domains"
+TFR6,cross_domain_empirical_principle_candidate,"multiple domains pass their own locked gates and a separate synthesis shows the common object is not vacuous","not_started","no theorem proof or physics replacement claim"
+TFR7,theorem_grade_front_readability,"formal assumptions mechanisms and broad observed replication are all satisfied","blocked","Theta_COT remains inactive"

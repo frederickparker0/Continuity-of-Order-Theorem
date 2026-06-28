@@ -1,0 +1,15 @@
+{
+  "status": "FRONT_ADAPTER_PREFLIGHT_READY_FOR_NO_SCORE_ROW_DESIGN",
+  "schema_field_count": 28,
+  "required_schema_field_count": 25,
+  "high_leakage_field_count": 10,
+  "branch_adapter_count": 6,
+  "ready_primary_adapter_count": 2,
+  "evidence_import_violation_count": 0,
+  "example_row_count": 2,
+  "example_field_violation_count": 0,
+  "current_or_next_ladder_rows": [
+    "TFR0"
+  ],
+  "claim_boundary": "schema and branch-adapter preflight only; no scoring, evidence import, or promotion"
+}
