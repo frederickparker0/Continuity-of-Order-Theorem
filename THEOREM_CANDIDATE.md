@@ -42,6 +42,16 @@ It is currently a theorem-candidate program with active evidence gates. The work
 
 For the formal route from this working idea to a mathematics candidate, see [Route to a Mathematics Candidate](MATHEMATICS_CANDIDATE.md). For the branch map, see [COT Branch Index](BRANCH_INDEX.md).
 
+## Foundation Boundary
+
+COT is not derived from an imported fused-geometry foundation. The live foundation keeps this rule: space variables and time/order variables remain separate observed inputs. Spatial fields, distances, placements, temporal/order fields, timestamps, intervals, and sequence structure may be used when they are observed, source-admitted, or reproducibly derived from such data.
+
+Modern datasets may include standard high-precision correction terms in their source pipelines. In COT, those corrections are source metadata, calibration context, or external-comparison context, not theorem premises. The project-wide rule is locked in `COT_FOUNDATIONAL_PHYSICS_BOUNDARY_LOCK_v0_1`.
+
+COT is not anti-standard-physics. It is foundation-independent at the COT object level and comparison-compatible at the testing level. Established physics can remain a baseline comparator and source-context framework, but it cannot dictate COT objects, coefficients, proof obligations, or promotion language.
+
+The comparator rule is handled as an annex, not a new branch: `COT_STANDARD_PHYSICS_COMPARATOR_ANNEX_v0_1`. Its rule is that comparison is allowed and dictation is forbidden.
+
 ## Branch Interpretations
 
 ### Turbulence
@@ -49,6 +59,12 @@ For the formal route from this working idea to a mathematics candidate, see [Rou
 COT asks whether source-followed path history in turbulence contains transition information missed by static or aggregate velocity/pressure summaries.
 
 Current state: future-material target payloads are repaired, but source provenance and scoring firewalls remain blocked.
+
+### Speed-Bound / Emergent Causal Limit
+
+COT asks whether bounded local update rules can explain why a finite propagation limit exists at all.
+
+Current state: a minimal theorem-candidate route is being formalized. The branch is restricted to a finite emergent influence bound and a no-score transition-handoff test category. The handoff category tracks ordered front transfer and energy transfer through media or conductors while keeping carrier identity optional or unobserved. It explicitly does not claim physical `c`, photon identity, vacuum-substrate proof, or replacement of established physics.
 
 ### Transition Front / Turbulence
 

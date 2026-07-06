@@ -27,6 +27,16 @@ Required next object: complete source-plus-target provenance.
 - Preserve the 96-payload live contract.
 - Do not score until source provenance is repaired.
 
+### Speed-Bound / Emergent Causal Limit
+
+Required next object: source-admitted handoff packet or exact proof blocker.
+
+- Keep space variables and time/order variables separate in the COT foundation.
+- Freeze exact influence definitions and invariance conditions before proof language.
+- Test carrier-identity relaxation only as a no-score handoff category.
+- Require input event, handoff structure, output event, leading-edge timing/order, energy or amplitude transfer, wrong-path controls, tail/scatter markers, and uncertainty.
+- Do not claim physical light-speed derivation, photon identity, or vacuum-substrate proof from medium slowdown or output matching alone.
+
 ### Transition Front / Turbulence
 
 Required next object: source-admission receipt or blocker contract.

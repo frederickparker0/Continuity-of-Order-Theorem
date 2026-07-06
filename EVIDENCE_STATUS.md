@@ -8,6 +8,7 @@ Research originator and project steward: **Frederick M. Parker**.
 |---|---|---|---|---|
 | Core mathematics candidate | theorem-candidate formalization | path/function/promotion definitions drafted | exact theorem objects and falsification conditions incomplete | No theorem |
 | Turbulence | C338 source-target contract clarified, no scoring | 20/20 future-material target payloads exported and read back; 96-payload contract defined | 76 source payloads need explicit-token reexport/hash admission or exact archived bundle | No L6/L7 |
+| Speed-bound / emergent causal limit | theorem-candidate route plus no-score handoff category | bounded-local-reach scaffold; carrier-identity relaxation / transition-handoff packet requirements | exact proof, influence definition, invariance conditions, and source-admitted handoff packets missing | No proof/promotion |
 | Transition front / turbulence | frozen single-domain sparse-front protocol | protocol `TURBULENCE_SINGLE_DOMAIN_PROTOCOL_FROZEN_SPARSE_FRONT_NO_SCORE_NO_PROMOTION` | source admission still blocked; true `Gamma_D` geometry not admitted | No score |
 | Fracture / crack propagation | C178 proof-obligation rerun, L2/O3 failed | source identity and latest-version metadata/boundary observations | no identifiable access artifact or exact official-md5 `H01.zip` payload | No scoring/promotion |
 | Plasma reconnection | C93 MMS scoring protocol locked, no score | C92/C93 intake/protocol; 40,710-row single-event seed | event/control register missing; needs at least 12 positives and 12 controls | No score |
@@ -34,6 +35,22 @@ Next required gate:
 3. Review the source-target contract without scoring.
 4. Freeze point-path versus region-support boundary.
 5. Only then prepare baseline/mutation scoring lock.
+
+## Speed-Bound Detail
+
+Key facts:
+
+- The speed-bound branch is a theorem-candidate route for finite emergent influence bounds.
+- The carrier-identity relaxation / transition-handoff category is no-score and no-promotion.
+- The lawful observable is the ordered front transfer plus energy transfer, not mandatory identity of one microscopic carrier.
+- The category is grounded in field propagation, material response, refraction, energy-flow accounting, boundary transmission, and conductor-signal analogy.
+- No physical light-speed derivation, photon identity claim, or vacuum-substrate proof is allowed.
+
+Next required gate:
+
+1. Freeze exact influence definitions and invariance conditions.
+2. Admit source packets with input event, medium or conductor state, output event, leading-edge timing/order, output energy or amplitude, carrier-identity claim state, latency controls, wrong-path controls, tail/scatter markers, and uncertainty.
+3. Keep all uses no-score until observed-data packet admission and controls are frozen.
 
 ## Transition Front Detail
 
