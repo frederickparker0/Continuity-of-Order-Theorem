@@ -8,6 +8,7 @@ This repository is a public-facing compendium of the COT research work across th
 
 - core mathematics candidate,
 - turbulence transition-path diagnostics,
+- speed-bound / emergent causal-limit theorem candidate,
 - transition-front turbulence protocol,
 - fracture / crack-propagation gates,
 - plasma reconnection gates,
