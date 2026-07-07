@@ -4,7 +4,7 @@ Research originator and project steward: **Frederick M. Parker**.
 
 ## Abstract
 
-This compendium records the current state of a Continuity-of-Order (COT) theorem-candidate program. The working hypothesis is that ordered path history can expose transition information that pointwise, aggregate, or static summaries can miss. The project has been tested or scaffolded across turbulence, transition-front, fracture, plasma, protein-folding, Planck/action-phase, and DESI/vacuum-energy diagnostic branches.
+This compendium records the current state of a Continuity-of-Order (COT) theorem-candidate program. The working hypothesis is that ordered path history can expose transition information that pointwise, aggregate, or static summaries can miss. The project has been tested or scaffolded across turbulence, speed-bound/emergent causal-limit, transition-front, fracture, plasma, protein-folding, Planck/action-phase, and DESI/vacuum-energy diagnostic branches.
 
 The current result is not a theorem. It is a structured evidence program with strict promotion gates, observed-data rules, failure logs, data-wall requests, and reproducibility packets. The public purpose of this package is to preserve the work honestly enough that another reader can see what was attempted, what passed locally, what failed, and what exact evidence is still required.
 
@@ -62,6 +62,24 @@ Current status:
 Primary blocker:
 
 - The 76 source-side payloads still need unchanged explicit-token JHTDB reexport/hash admission, or one byte-identical official archived bundle.
+
+### Speed-Bound / Emergent Causal Limit
+
+Current claim:
+
+> COT can ask whether bounded local update rules explain why a finite propagation limit exists at all, but this is only a theorem-candidate route.
+
+Current status:
+
+- A minimal bounded-local-reach theorem-candidate route exists.
+- A no-score carrier-identity relaxation / transition-handoff test category was added.
+- The handoff category treats the lawful observable as ordered front transfer and energy transfer, not mandatory identity of one microscopic carrier.
+- The grounding uses field propagation, material response, refraction, energy-flow accounting, boundary transmission, and conductor-signal analogy.
+- No observed data packet has been admitted for this branch.
+
+Primary blocker:
+
+- The branch still needs exact influence definitions, invariance conditions, and source-admitted input-output handoff packets with leading-edge timing/order, energy or amplitude transfer, wrong-path controls, tail/scatter markers, and uncertainty.
 
 ### Transition Front / Turbulence
 
