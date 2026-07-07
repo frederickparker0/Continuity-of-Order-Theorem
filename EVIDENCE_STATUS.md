@@ -52,6 +52,15 @@ Next required gate:
 2. Admit source packets with input event, medium or conductor state, output event, leading-edge timing/order, output energy or amplitude, carrier-identity claim state, latency controls, wrong-path controls, tail/scatter markers, and uncertainty.
 3. Keep all uses no-score until observed-data packet admission and controls are frozen.
 
+Promotion / kill table:
+
+| State | Required condition | Result |
+| --- | --- | --- |
+| Proof-attempt eligible | Exact influence definition and invariance conditions are frozen without using Einsteinian spacetime, Lorentz transforms, photon identity, or physical `c` as COT premises. | May move from scaffold to formal proof attempt. |
+| Data-gate eligible | Source-admitted handoff packets include input event, medium/conductor state, output event, leading-edge timing/order, energy or amplitude transfer, controls, tail/scatter markers, and uncertainty. | May run no-score handoff audit. |
+| Promotion blocked | Evidence is only medium slowdown, output matching, or carrier-identity ambiguity without full handoff controls. | Remains no-score and no-promotion. |
+| Branch quarantine | The result requires hidden spacetime premises, hidden correction reuse, post-hoc reinterpretation, failed controls, or untracked uncertainty. | Reject as speed-bound evidence until rebuilt from clean source conditions. |
+
 ## Transition Front Detail
 
 Key facts:
@@ -133,6 +142,15 @@ Next required gate:
 2. Predeclare strict prediction tests.
 3. Keep failure ledger authoritative.
 4. Promote only if strict prediction gates pass without language drift.
+
+Promotion / kill table:
+
+| State | Required condition | Result |
+| --- | --- | --- |
+| Recovery accepted | `kappa_A = hbar` mapping is frozen before scoring and source-grade evidence reproduces known action-phase relations without target fitting. | Counts as recovery evidence only. |
+| Heldout-promotion candidate | A strict source-grade heldout prediction passes with `kappa_A` locked before the target, full uncertainty, unit audit, baselines, and mutation controls. | May be considered for heldout recovery promotion. |
+| Derivation blocked | The branch imports SI exact constants, standard quantum equations, or fitted constants as proof material. | Comparator/recovery only; no derivation claim. |
+| Branch quarantine | Strict rows fail, correction metadata is missing, units are unresolved, or a coefficient was selected because it made the target work. | No promotion; preserve the failure ledger. |
 
 ## DESI / Vacuum Energy Detail
 
