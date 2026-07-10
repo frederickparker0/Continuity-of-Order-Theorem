@@ -49,6 +49,8 @@ Current live public state: theorem-candidate branch only. The v0.1 target is a m
 
 The active positive prediction target is: Time is measured event order. Light exposes a lawful transfer constant c. Space is tested as lawful support for ordered transfer. This is not restricted to human-visible light. It concerns physical radiation, signal, and source-to-detector event-front transfer.
 
+The Planck/light-speed companion framing is recorded in [Planck / Light-Speed Framing](PLANCK_LIGHT_SPEED_FRAMING.md): if `c` is the constant of bounded light-transfer order, COT asks whether `h` is the constant of action-phase order. This is a research bridge, not a derivation claim.
+
 The transition-handoff category is grounded in field propagation, material response, refraction, energy-flow accounting, boundary transmission, and conductor-signal analogy. It is not a derivation of physical light speed, not a photon identity claim, not a vacuum-substrate proof, and not a replacement for established physics.
 
 ### Transition Front / Turbulence
@@ -92,6 +94,8 @@ Protein folding remains a diagnostic/reproduction branch. It has local Domainome
 The Planck branch tests whether COT can recover Planck's constant as an invariant action-phase kernel:
 
 `S = kappa_A phi`, `E = kappa_A omega`, `p = kappa_A k`, with `kappa_A = hbar`.
+
+Its bridge to the light-transfer lane is the question: if `c` is the constant of bounded light-transfer order, is `h` the constant of action-phase order?
 
 Current honest state:
 

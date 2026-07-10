@@ -66,6 +66,8 @@ COT asks whether bounded local update rules can explain why a finite propagation
 
 Current state: a minimal theorem-candidate route is being formalized. The branch is restricted to a finite emergent influence bound and a no-score transition-handoff test category. The handoff category tracks ordered front transfer and energy transfer through media or conductors while keeping carrier identity optional or unobserved. It explicitly does not claim physical `c`, photon identity, vacuum-substrate proof, or replacement of established physics.
 
+The live prediction target is: Time is measured event order. Light exposes a lawful transfer constant c. Space is tested as lawful support for ordered transfer.
+
 ### Transition Front / Turbulence
 
 COT asks whether a transition front can be read as ordered path history without falsely promoting sparse point anchors into a true geometric front.
@@ -95,6 +97,8 @@ Current state: local diagnostic signals and an external validator exist, but pub
 COT asks whether action-phase order can recover Planck's constant as `kappa_A = hbar` under real-data recovery tests.
 
 Current state: partial recovery evidence exists, but strict prediction/source-grade promotion is blocked. No derivation claim is allowed.
+
+The Planck/light-speed bridge asks whether `c` is the constant of bounded light-transfer order while `h` is the constant of action-phase order. This is a search framing only; it is not a derivation of `c`, `h`, or `hbar`.
 
 ### DESI / Vacuum Energy / theta_V
 

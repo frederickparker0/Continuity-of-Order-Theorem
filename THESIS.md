@@ -47,3 +47,11 @@ The speed-bound and D5 leading-edge lanes now carry a positive prediction target
 This is not limited to human-visible optical light. In this statement, light means physical radiation, signal, and source-to-detector event-front transfer.
 
 The prediction is not yet proof. It names what COT should look for: source-admitted event records where ordered transfer from source to detector survives fixed threshold rules, latency correction, uncertainty intervals, and wrong controls.
+
+## Planck / Light-Speed Framing
+
+The Planck/action-phase companion is:
+
+> If c is the constant of bounded light-transfer order, is h the constant of action-phase order?
+
+This bridge is recorded in [Planck / Light-Speed Framing](PLANCK_LIGHT_SPEED_FRAMING.md). It does not derive `c`, `h`, or `hbar`. It tells the project what to look for: a source-admitted bridge where event order, light-transfer order, and action-phase order survive their own gates without retuning.
