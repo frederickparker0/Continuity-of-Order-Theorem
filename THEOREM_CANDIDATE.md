@@ -8,6 +8,8 @@ Systems that appear chaotic, turbulent, unstable, or failure-driven may still pr
 
 This is the working Continuity-of-Order theorem candidate.
 
+For the math-facing packet, including definitions, proof chains, and branch-specific formal obligations, see [Continuity-of-Order Math Packet](MATH_PACKET.md).
+
 ## Core Conjecture
 
 Let a physical or empirical system be observed as an ordered path of states:

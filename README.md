@@ -37,7 +37,14 @@ The strongest current state is:
 
 Start with:
 
+- [Math Packet](MATH_PACKET.md)
 - [Theorem Candidate](THEOREM_CANDIDATE.md)
+- [Formal Core Definitions](docs/formal/CORE_DEFINITIONS_AND_CLAIM_GRAMMAR.md)
+- [Speed-Bound Minimal Proof](docs/formal/SPEED_BOUND_MINIMAL_PROOF.md)
+- [Planck Action-Phase Spine](docs/formal/PLANCK_ACTION_PHASE_SPINE.md)
+- [Turbulence Path Functional Candidate](docs/formal/TURBULENCE_PATH_FUNCTIONAL_CANDIDATE.md)
+- [Open Proof Obligations](docs/formal/OPEN_PROOF_OBLIGATIONS.md)
+- [Planck / Light-Speed Framing](PLANCK_LIGHT_SPEED_FRAMING.md)
 - [Attribution](ATTRIBUTION.md)
 - [Branch Index](BRANCH_INDEX.md)
 - [Foundational Physics Boundary](docs/FOUNDATIONAL_PHYSICS_BOUNDARY.md)

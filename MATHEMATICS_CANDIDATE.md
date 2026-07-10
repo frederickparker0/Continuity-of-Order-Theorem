@@ -4,6 +4,8 @@ Research originator and project steward: **Frederick M. Parker**.
 
 This document states how the Continuity-of-Order work can move from research program toward a mathematical candidate without pretending it has already arrived.
 
+For the current public math packet, including the closed minimal speed-bound proof and branch-specific formal spines, see [Continuity-of-Order Math Packet](MATH_PACKET.md).
+
 ## Current Object
 
 COT is currently best described as a path-history theorem candidate:
