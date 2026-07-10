@@ -47,6 +47,8 @@ This branch asks whether bounded local COT update rules can yield a finite invar
 
 Current live public state: theorem-candidate branch only. The v0.1 target is a minimal bounded-local-reach result. A new no-score carrier-identity relaxation / transition-handoff category treats the lawful object as ordered front transfer and energy transfer, not mandatory persistent identity of one microscopic carrier.
 
+The active positive prediction target is: Time is measured event order. Light exposes a lawful transfer constant c. Space is tested as lawful support for ordered transfer. This is not restricted to human-visible light. It concerns physical radiation, signal, and source-to-detector event-front transfer.
+
 The transition-handoff category is grounded in field propagation, material response, refraction, energy-flow accounting, boundary transmission, and conductor-signal analogy. It is not a derivation of physical light speed, not a photon identity claim, not a vacuum-substrate proof, and not a replacement for established physics.
 
 ### Transition Front / Turbulence

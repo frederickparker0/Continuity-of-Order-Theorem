@@ -37,3 +37,13 @@ The live question is:
 The current answer is:
 
 > Not yet. The next honest work is to close the exact data/provenance gates and then run locked scoring attempts.
+
+## Event-Order / Light-Transfer Prediction
+
+The speed-bound and D5 leading-edge lanes now carry a positive prediction target:
+
+> Time is measured event order. Light exposes a lawful transfer constant c. Space is tested as lawful support for ordered transfer.
+
+This is not limited to human-visible optical light. In this statement, light means physical radiation, signal, and source-to-detector event-front transfer.
+
+The prediction is not yet proof. It names what COT should look for: source-admitted event records where ordered transfer from source to detector survives fixed threshold rules, latency correction, uncertainty intervals, and wrong controls.
