@@ -1,0 +1,10 @@
+{
+  "status": "TRANSITION_FRONT_DISCOVERY_LOGS_PASS_NO_FORCED_PROMOTION",
+  "gap_row_count": 9,
+  "pattern_row_count": 121,
+  "promotion_ladder_row_count": 8,
+  "audit_row_count": 139,
+  "blocker_count": 0,
+  "blockers": [],
+  "claim_boundary": "discovery log audit only; no scoring, evidence import, promotion, or theorem claim"
+}

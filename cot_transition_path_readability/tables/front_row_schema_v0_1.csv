@@ -1,0 +1,29 @@
+field_name,required,data_type,description,domain_notes,leakage_risk
+row_id,yes,string,unique row identifier,stable across reruns,low
+branch_id,yes,string,domain branch such as fracture turbulence protein_folding or desi,used for evidence isolation,low
+domain,yes,string,physical or state-transition domain name,examples solid_fracture flow_transition folding_state cosmology_parameter,low
+material_class,yes,string,material or system class being tested,solid liquid gas plasma protein cosmology or adapter class,low
+source_id,yes,string,source artifact or dataset identifier,must resolve to source index entry,medium
+source_independence_status,yes,string,independent local_only rehearsal_only unresolved or not_applicable,blocks false replication claims,medium
+current_index,yes,string,current time frame stage cycle or state index,must precede future target,high
+future_index,yes,string,future time frame stage cycle or state index,target only not feature,high
+phi_definition_id,yes,string,declared order or state parameter identifier,must be frozen before scoring,high
+phi_current_pre_event,yes,string,current phi value or reference available before event,no future phi allowed,high
+front_extraction_rule_id,yes,string,declared rule for extracting Gamma from phi,must be outcome-blind,high
+front_id,yes,string,identifier for extracted front or front segment,domain-specific,medium
+front_point,yes,string,point or segment coordinate on Gamma,coordinate convention must be declared,medium
+normal_vector,yes,string,local normal vector or not_applicable with reason,required for strongest target,medium
+tangent_vector,yes,string,local tangent vector or not_applicable with reason,required for geometric fronts,medium
+curvature_estimate,no,string,front curvature or declared not_used,predeclared smoothing required,medium
+front_sharpness,no,string,gradient or contrast magnitude across front,pre-event only,high
+local_window_rule_id,yes,string,front-local neighborhood rule for features,must not use target labels,high
+pre_event_field_names,yes,string,semicolon-separated fields used as inputs,all must be available at current_index,high
+persistence_baseline_id,yes,string,history identity or continuation baseline,required for residual target,medium
+domain_physics_baseline_ids,yes,string,semicolon-separated conventional or physics proxy baselines,domain-specific,medium
+future_front_displacement,yes,string,future displacement class or value for Gamma,heldout target only,high
+residual_target_definition_id,yes,string,target after subtracting persistence or identity baseline,preferred target is residual normal motion,high
+split_id,yes,string,frozen split fold holdout or train validation test id,must be selected before scoring,medium
+wrong_control_ids,yes,string,semicolon-separated wrong-front wrong-time shuffled rotated random controls,must be frozen before scoring,medium
+validity_floor_id,yes,string,row and class balance requirements,invalid holdouts reported not hidden,medium
+claim_boundary_id,yes,string,allowed and forbidden claim packet id,prevents evidence transfer,low
+artifact_hashes,no,string,hashes or manifest references for source rows and protocol artifacts,required before promotion language,low

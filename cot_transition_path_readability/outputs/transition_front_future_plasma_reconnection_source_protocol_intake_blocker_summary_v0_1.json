@@ -1,0 +1,52 @@
+{
+  "status": "future_plasma_source_protocol_intake_blocker_frozen_no_score",
+  "blocker_id": "TF100_FUTURE_PLASMA_RECONNECTION_SOURCE_PROTOCOL_INTAKE_BLOCKER_V0_1",
+  "upstream_selector_id": "TF99_CROSS_BRANCH_EXECUTABLE_LANE_SELECTOR_V0_1",
+  "source_protocol_intake_blocker_frozen": true,
+  "observed_source_indexed": false,
+  "data_access_required": true,
+  "required_source_family": "observed_magnetic_reconnection_plasma_source",
+  "required_protocol_fields": [
+    "source_admission",
+    "phi_D",
+    "Gamma_D",
+    "time_state_ordering",
+    "pre_event_fields",
+    "future_target",
+    "split",
+    "baselines",
+    "wrong_controls",
+    "validity_floors",
+    "claim_boundary"
+  ],
+  "required_controls": [
+    "persistence_history",
+    "domain_physics",
+    "magnetic_topology",
+    "source_position_geometry",
+    "random_null",
+    "shuffled_label",
+    "wrong_time",
+    "wrong_front",
+    "wrong_orientation"
+  ],
+  "forbidden_substitutes": [
+    "synthetic_only",
+    "analogy_only",
+    "cross_branch_evidence_import",
+    "post_hoc_target_definition",
+    "theory_first_rescue",
+    "adapter_admission_without_source_protocol_packet"
+  ],
+  "minimal_user_action": "provide_or_index_observed_plasma_reconnection_source_and_protocol_packet",
+  "adapter_admission_allowed": false,
+  "scoring_admitted": false,
+  "promotion_language_admitted": false,
+  "evidence_import_admitted": false,
+  "cross_branch_evidence_import_admitted": false,
+  "blocker_entry_count": 8,
+  "next_work_id": "TF101",
+  "next_gate": "STOP_FOR_USER_DATA_ACCESS_future_plasma_observed_source_protocol_packet",
+  "claim_boundary": "future_plasma_source_protocol_intake_blocker_only_no_adapter_admission_no_scoring_no_promotion_no_theorem_no_evidence_import_no_cross_branch_evidence_import",
+  "data_access_report": "cot_transition_path_readability/outputs/transition_front_data_access_required_future_plasma_reconnection_TF100_v0_1.md"
+}
