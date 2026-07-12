@@ -23,7 +23,7 @@ Promotion effect: blocked.
 Current blocker:
 
 - The transition-front turbulence protocol is frozen only as a sparse point-path front surrogate.
-- It explicitly refuses a true `Gamma_D` geometric-front claim.
+- It explicitly refuses a true `Gamma_i` ordered/geometric-front claim until detector state, ordered change, support continuity, uncertainty, and controls are source-admitted.
 - Source-plus-target scoring remains blocked because the 76 source payload rows are not admitted.
 
 Promotion effect: protocol only, no score.

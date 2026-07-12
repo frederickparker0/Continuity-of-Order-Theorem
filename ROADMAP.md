@@ -42,7 +42,8 @@ Required next object: source-admitted handoff packet or exact proof blocker.
 Required next object: source-admission receipt or blocker contract.
 
 - Preserve the sparse-front residual-class protocol boundary.
-- Keep true `Gamma_D` front geometry separate until normals, tangents, and front motion are admitted.
+- Keep true `Gamma_i` front geometry separate until ordered change, support continuity, normals, tangents, and front motion are admitted.
+- Use the ordered transition-front rule as the next repair target before any transition-front scoring claim.
 - Admit the unchanged 76-source hash lane against C337 before scoring.
 - Do not import turbulence promotion credit from earlier non-transition-front branch results.
 

@@ -44,8 +44,9 @@ Minimal next reproducible step:
 
 1. Preserve the sparse-front residual-class adapter boundary.
 2. Admit the unchanged 76-source hash lane against C337.
-3. Do not upgrade point anchors into true `Gamma_D` front geometry.
+3. Do not upgrade point anchors into true `Gamma_i` front geometry.
 4. Score only after source admission and only under the frozen baselines/controls.
+5. For any ordered-front test, run the ordered transition-front rule: detector state, stable ordered change, support continuity, post-transition-state preservation, and wrong-order/mutation controls.
 
 ## Fracture / Crack Propagation Reproduction Route
 

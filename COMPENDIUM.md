@@ -87,12 +87,13 @@ Current status:
 
 - `COT_TRANSITION_FRONT_TURBULENCE_SINGLE_DOMAIN_PROTOCOL_v0_1` is frozen.
 - The lane is a sparse point-path front surrogate with a residual class-transition target.
-- It is not a true `Gamma_D` front with local normals, tangents, or residual normal motion.
+- It is not a true `Gamma_i` ordered transition front with source-admitted support continuity, local normals, tangents, or residual normal motion.
+- A new ordered transition-front rule candidate requires detector state, ordered change, support continuity, and control survival before any `Gamma_i` claim.
 - It inherits the C337/C338 `76+20` receipt chain but remains no-score.
 
 Primary blocker:
 
-- Admit the 76 source hashes before scoring; admit true front geometry separately before any geometric front-motion claim.
+- Admit the 76 source hashes before scoring; admit true ordered-front geometry separately before any `Gamma_i` or geometric front-motion claim.
 
 ### Fracture / Crack Propagation
 
@@ -167,6 +168,7 @@ The work has not yet produced a theorem, but it has produced useful negative str
 - Target payloads are not enough without source provenance.
 - Point-path evidence cannot be promoted to region-support evidence.
 - Sparse front anchors cannot be promoted to geometric front motion.
+- Detector-front evidence cannot be promoted to ordered transition-front evidence without `T_i`, `H_i`, uncertainty, and controls.
 - A local signal can be absorbed by strong baselines.
 - Wrong-form and mutation survival are serious blockers, not details.
 - Claim language must be locked as carefully as code or data.

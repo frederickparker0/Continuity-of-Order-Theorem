@@ -23,7 +23,7 @@ Comparator work stays inside the [Standard Physics Comparator Annex](docs/STANDA
 | Core mathematics candidate | Can path-history order be formalized as a theorem-shaped object? | Candidate objects and promotion rules drafted | Definitions and falsification conditions still need tightening | theorem candidate only |
 | Turbulence | Can source-followed path history reveal transition information missed by static or aggregate flow summaries? | C338 repaired target cardinality and froze a 96-payload source-plus-target contract | 76 JHTDB source payloads still need explicit-token reexport/hash admission or exact archived bundle | no L6/L7 promotion |
 | Speed-bound / emergent causal limit | Can bounded local COT update rules explain why a finite propagation limit exists at all? | theorem-candidate scaffold plus no-score transition-handoff test category | exact proof, influence definition, invariance conditions, and source-admitted handoff packets remain open | theorem candidate only |
-| Transition front / turbulence | Can a turbulence transition front be tested without upgrading sparse anchors into a fake geometric front? | `TURBULENCE_SINGLE_DOMAIN_PROTOCOL_FROZEN_SPARSE_FRONT_NO_SCORE_NO_PROMOTION` | source admission still blocked; true `Gamma_D` geometry not admitted | protocol only, no score |
+| Transition front / turbulence | Can a turbulence transition front be tested without upgrading sparse anchors into a fake geometric front? | sparse-front protocol plus ordered transition-front rule candidate | source admission still blocked; true `Gamma_i` geometry and controls not admitted | formal rule candidate, no score |
 | Fracture / crack propagation | Can COT detect crack-growth or propagation boundaries from observed fracture paths? | C178 proof-obligation rerun completed; source identity/version metadata passed only | L2/O3 failed: no identifiable access artifact or complete official-md5 `H01.zip` payload | no scoring, no promotion |
 | Plasma reconnection | Can path features in MMS plasma data recover magnetic reconnection events under event-heldout scoring? | C92 intake lock and C93 scoring protocol lock exist; 40,710-row single-event seed admitted | requires at least 12 positive reconnection intervals and 12 controls before scoring | protocol only, no score |
 | Protein folding | Can ordered folding/stability evidence show diagnostic structure beyond static summaries? | local Domainome diagnostics and C193 external-reproduction validator | independent reproduction and generalization absent | public promotion blocked |
@@ -59,7 +59,9 @@ The current lane is explicitly only:
 
 `sparse point-path front surrogate + residual class-transition target + no-score claim boundary`.
 
-It is not a true `Gamma_D` front with local normals, tangents, or residual normal motion. The protocol inherits the C337/C338 `76+20` contract, keeps the 20 target payloads as no-score target construction evidence, and remains blocked because the 76 source payload rows still need explicit-token reexport or byte-identical archived-bundle admission.
+It is not a true `Gamma_i` front with local normals, tangents, residual normal motion, or a source-admitted front geometry. The protocol inherits the C337/C338 `76+20` contract, keeps the 20 target payloads as no-score target construction evidence, and remains blocked because the 76 source payload rows still need explicit-token reexport or byte-identical archived-bundle admission.
+
+The new formal repair path is the ordered transition-front rule: detector state plus ordered change plus support continuity plus control survival. This is a candidate rule for preventing detector-only promotion, not a transition-front proof.
 
 ### Fracture / Crack Propagation
 

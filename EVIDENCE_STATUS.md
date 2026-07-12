@@ -9,7 +9,7 @@ Research originator and project steward: **Frederick M. Parker**.
 | Core mathematics candidate | theorem-candidate formalization | path/function/promotion definitions drafted | exact theorem objects and falsification conditions incomplete | No theorem |
 | Turbulence | C338 source-target contract clarified, no scoring | 20/20 future-material target payloads exported and read back; 96-payload contract defined | 76 source payloads need explicit-token reexport/hash admission or exact archived bundle | No L6/L7 |
 | Speed-bound / emergent causal limit | theorem-candidate route plus no-score handoff category | bounded-local-reach scaffold; carrier-identity relaxation / transition-handoff packet requirements | exact proof, influence definition, invariance conditions, and source-admitted handoff packets missing | No proof/promotion |
-| Transition front / turbulence | frozen single-domain sparse-front protocol | protocol `TURBULENCE_SINGLE_DOMAIN_PROTOCOL_FROZEN_SPARSE_FRONT_NO_SCORE_NO_PROMOTION` | source admission still blocked; true `Gamma_D` geometry not admitted | No score |
+| Transition front / turbulence | frozen sparse-front protocol plus ordered transition-front rule candidate | protocol `TURBULENCE_SINGLE_DOMAIN_PROTOCOL_FROZEN_SPARSE_FRONT_NO_SCORE_NO_PROMOTION`; rule candidate for `Gamma_i` | source admission still blocked; true `Gamma_i` geometry and controls not admitted | No score |
 | Fracture / crack propagation | C178 proof-obligation rerun, L2/O3 failed | source identity and latest-version metadata/boundary observations | no identifiable access artifact or exact official-md5 `H01.zip` payload | No scoring/promotion |
 | Plasma reconnection | C93 MMS scoring protocol locked, no score | C92/C93 intake/protocol; 40,710-row single-event seed | event/control register missing; needs at least 12 positives and 12 controls | No score |
 | Protein folding | External-reproduction validator prepared | local Domainome diagnostic/robustness packets; ProteinGym baseline/control scaffolding | independent reproduction and generalization absent | No public promotion |
@@ -67,14 +67,15 @@ Key facts:
 
 - The transition-front turbulence protocol is frozen as a sparse point-path front surrogate.
 - It uses a residual class-transition target and a no-score claim boundary.
-- It is not a true `Gamma_D` front with normals, tangents, or residual normal motion.
+- It is not a true `Gamma_i` ordered transition front with source-admitted support continuity, normals, tangents, or residual normal motion.
+- The ordered transition-front rule candidate now requires detector state, stable ordered change, support continuity, post-transition-state preservation, and control survival.
 - It inherits the C337/C338 `76+20` contract.
 
 Next required gate:
 
 1. Admit the unchanged 76 source hashes against C337.
 2. Preserve the sparse-front/point-path boundary.
-3. Add any future true-front geometry only through a separately frozen `Gamma_D` admission.
+3. Add any future true-front geometry only through a separately frozen `Gamma_i` admission.
 4. Do not score before source admission.
 
 ## Fracture / Crack Propagation Detail
