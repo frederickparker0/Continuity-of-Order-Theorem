@@ -42,6 +42,7 @@ Start with:
 - [Formal Core Definitions](docs/formal/CORE_DEFINITIONS_AND_CLAIM_GRAMMAR.md)
 - [Speed-Bound Minimal Proof](docs/formal/SPEED_BOUND_MINIMAL_PROOF.md)
 - [Planck Action-Phase Spine](docs/formal/PLANCK_ACTION_PHASE_SPINE.md)
+- [Ordered Transition-Front Rule](docs/formal/ORDERED_TRANSITION_FRONT_RULE.md)
 - [Turbulence Path Functional Candidate](docs/formal/TURBULENCE_PATH_FUNCTIONAL_CANDIDATE.md)
 - [Open Proof Obligations](docs/formal/OPEN_PROOF_OBLIGATIONS.md)
 - [Planck / Light-Speed Framing](PLANCK_LIGHT_SPEED_FRAMING.md)
@@ -72,6 +73,7 @@ Useful search phrases:
 - COT theorem candidate
 - COT path-history diagnostics
 - COT turbulence transition front
+- COT ordered transition-front rule
 - COT fracture propagation
 - COT plasma reconnection
 - COT protein folding

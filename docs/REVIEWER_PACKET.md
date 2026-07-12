@@ -49,7 +49,7 @@ The best challenges are specific:
 ## What Would Be a Major Contribution
 
 - A clean source-provenance repair for the turbulence branch.
-- A source-admitted transition-front sparse-front scoring gate, or a separately admitted true `Gamma_D` front geometry.
+- A source-admitted transition-front sparse-front scoring gate, or a separately admitted true `Gamma_i` front geometry under the ordered transition-front rule.
 - A valid fracture source/access admission.
 - An MMS reconnection event/control register.
 - An independent protein-folding reproduction.

@@ -65,6 +65,25 @@ Open:
 - mechanism bridge between COT functional and flow evolution;
 - uncertainty and mutation-control hardening.
 
+## Transition-Front Obligations
+
+Closed or partially closed:
+
+- detector/front-presence semantics may be discussed when source-grounded;
+- ordered transition-front rule candidate now separates detector state from transition-front evidence.
+
+Open:
+
+- source-admitted ordered transition rule;
+- frozen sign convention;
+- frozen hysteresis/window rule;
+- frozen support-continuity map;
+- post-transition-state preservation under the support map;
+- uncertainty rule for `Gamma_i`;
+- same-time detector, magnitude-only, persistence, reversed-order, shuffled-order, and wrong-front controls.
+
+Detector admission alone is not enough. A branch must admit `Gamma_i` under the ordered transition-front rule or remain detector-only.
+
 ## Branch Promotion Rule
 
 No branch can promote by explanation alone.

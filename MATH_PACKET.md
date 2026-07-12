@@ -64,6 +64,7 @@ That grammar is not itself a proof. It is the minimum structure required before 
 | Planck / action-phase | `S = kappa_A phi`, `E = kappa_A omega`, `p = kappa_A k` | structural recovery interface, partial source-locked evidence | recovery target `kappa_A = hbar`, no derivation |
 | Turbulence path functional | `cot_energy_growth_contrast` on ordered PIV paths | local empirical candidate with failure boundaries | locally frozen ordinary-Re PIV prediction candidate |
 | Planck / speed-bound bridge | compare `v_max = R / delta_tau` with `kappa_A = hbar` lanes | research bridge only | may compare transfer-order and action-phase-order gates; no import of proof between lanes |
+| Ordered transition-front rule | detector `D_i`, signed change `T_i`, support map `H_i`, front object `Gamma_i` | formal rule candidate after detector-only failures | detector state plus ordered change plus support continuity plus controls |
 
 ## Closed Proof Chain: Minimal Speed-Bound
 
@@ -179,6 +180,52 @@ COT solves turbulence.
 ```
 
 Detailed note: [Turbulence Path Functional Candidate](docs/formal/TURBULENCE_PATH_FUNCTIONAL_CANDIDATE.md).
+
+## Ordered Transition-Front Rule
+
+The transition-front branch now separates detector evidence from ordered-front evidence.
+
+Detector state alone is only partial evidence:
+
+```text
+F_i = {q in Omega_i : D_i(q) = 1}
+```
+
+An admissible ordered transition-front object requires:
+
+```text
+detector state + ordered change + support continuity + control survival
+```
+
+The signed transition object is:
+
+```text
+T_i(q) = +1 if stable 0 -> 1 across a frozen hysteresis window
+T_i(q) = -1 if stable 1 -> 0 across a frozen hysteresis window
+T_i(q) = 0 otherwise
+```
+
+The ordered front object is:
+
+```text
+Gamma_i = {q in Omega_i : T_i(q) != 0 and support-continuity holds}
+```
+
+The support map must preserve the post-transition detector state. Mapping to an arbitrary next cell is not enough.
+
+Allowed claim:
+
+```text
+COT has a formal ordered transition-front rule candidate with executable rejection tests.
+```
+
+Forbidden claim:
+
+```text
+COT proves transition-front prediction.
+```
+
+Detailed note: [Ordered Transition-Front Rule](docs/formal/ORDERED_TRANSITION_FRONT_RULE.md).
 
 ## What Would Make This More Mathematical
 

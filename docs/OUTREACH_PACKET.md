@@ -12,6 +12,8 @@ Continuity-of-Order is a theorem-candidate research program testing whether orde
 
 Continuity-of-Order (COT) is a public theorem-candidate framework by Frederick M. Parker. It tests whether ordered histories can expose transitions, failures, or boundary changes across turbulence, transition-front, fracture, plasma, protein-folding, Planck/action-phase, and DESI/vacuum-energy branches. The repository includes claim boundaries, failure logs, data walls, reproducibility routes, and contribution templates.
 
+The transition-front repair path now includes an ordered transition-front rule candidate: detector state alone is not enough; a candidate front must show ordered change, support continuity, and control survival before any front claim is allowed.
+
 ## Longer Public Description
 
 COT does not claim to solve turbulence, protein folding, plasma reconnection, fracture propagation, Planck's constant, or vacuum energy. Instead, it asks a narrower testable question: can a frozen path-history functional recover or constrain transitions better than static, pointwise, or aggregate baselines under observed-data rules?

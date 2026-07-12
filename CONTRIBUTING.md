@@ -41,7 +41,8 @@ The most useful contributions right now are specific, checkable repairs.
 - Reproduce the frozen single-domain protocol.
 - Preserve the sparse-front residual-class boundary.
 - Help admit the 76-source hash lane against C337.
-- Propose a separate true `Gamma_D` front-geometry admission only if normals, tangents, and front motion are source-admitted.
+- Test the ordered transition-front rule candidate: detector state, ordered change, support continuity, post-transition-state preservation, and control survival.
+- Propose a separate true `Gamma_i` front-geometry admission only if normals, tangents, support continuity, and front motion are source-admitted.
 
 ### Fracture / Crack Propagation
 

@@ -72,7 +72,7 @@ Current state: a minimal theorem-candidate route is being formalized. The branch
 
 COT asks whether a transition front can be read as ordered path history without falsely promoting sparse point anchors into a true geometric front.
 
-Current state: a single-domain turbulence transition-front protocol is frozen as a sparse-front residual class-transition adapter. It is no-score and no-promotion until source admission is repaired.
+Current state: a single-domain turbulence transition-front protocol is frozen as a sparse-front residual class-transition adapter. A separate ordered transition-front rule candidate now requires detector state, ordered change, support continuity, and control survival before any `Gamma_i` front claim. It is still no-score and no-promotion until source admission and branch-specific controls are repaired.
 
 ### Fracture / Crack Propagation
 
