@@ -31,7 +31,7 @@ The engineering corrections establish exclusive ordinary-prefix versus failure-c
 
 ## Failure record
 
-The closed Task 3 epoch recorded 106 distinct keys and 134 zero-credit events. The global ledger records 400 keys and 474 events.
+The closed Task 3 epoch recorded 106 distinct keys and 134 zero-credit events. At the publication snapshot frozen on 2026-08-08 immediately after draft PR creation and remote verification, the global ledger recorded 401 keys and 475 events. This is a fixed snapshot, not a live counter.
 
 | Category | Events | Keys |
 | --- | ---: | ---: |
